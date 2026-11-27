@@ -12,7 +12,9 @@ Use the links below to access the materials for each milestone.
 - Folder: [Milestone 2 – Improve](https://github.com/ruvejdagjyrevci/DL-HW-Retrieval-Augmented-Generation-RAG/tree/main/Milestone%202%20-%20Improve)
 - README: [Milestone 2 README](https://github.com/ruvejdagjyrevci/DL-HW-Retrieval-Augmented-Generation-RAG/blob/main/Milestone%202%20-%20Improve/README.md)
 
-
+**`Milestone 3 – Contribute`**
+- Folder: [Milestone 3 – Contribute](https://github.com/ruvejdagjyrevci/DL-HW-Retrieval-Augmented-Generation-RAG/tree/main/Milestone%203%20-%20Contribute)
+- README: [Milestone 3 README](https://github.com/ruvejdagjyrevci/DL-HW-Retrieval-Augmented-Generation-RAG/blob/main/Milestone%203%20-%20Contribute/README.md)
 ---
 
 ## Overview
