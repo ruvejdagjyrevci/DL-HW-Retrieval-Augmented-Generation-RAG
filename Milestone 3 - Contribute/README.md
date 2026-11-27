@@ -22,7 +22,7 @@ Use the link below to return to the main project page and access the overall pro
 
 | Resource | Notebook | Link |
 | --- | --- | --- |
-| Milestone 3 - Contribute | [Notebook](HW_DL_RAG_Solution.ipynb) | [![Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](TBA) |
+| Milestone 3 - Contribute | [Notebook](HW_DL_RAG_Solution.ipynb) | [![Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1GQPdnTzxelu1pnKODq3xCLzx4stmYTsX?usp=sharing) |
 
 The notebook contains Milestones 1–3 (T1–T19) and is saved **with all outputs visible**, so every number in this README can be checked without rerunning the code.
 
